@@ -1,0 +1,6 @@
+{
+  "name": "ডকুমেন্ট খাতা ও ডিজাইনার (DocKhata)",
+  "description": "কাস্টম ডকুমেন্ট ডিজাইনার, স্টক খাতা ও ইনভয়েস মেকার - অফলাইন ও গুগল ড্রাইভ ব্যাকআপ এবং রিয়েল-টাইম কোলাবরেশন সহ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
